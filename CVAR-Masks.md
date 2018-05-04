@@ -19,7 +19,7 @@ TTT_TEAM_DETECTIVE & 10 // true
 
 
 Examples for convar values:
-* 0 - Nothing
+* 1 - Unassigned
 * 2 - Innocent
 * 4 - Traitor
 * 8 - Detective
