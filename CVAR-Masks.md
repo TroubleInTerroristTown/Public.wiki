@@ -15,3 +15,15 @@ If one wants to enable a mask for both INNOCENT and DETECTIVE but not for either
 TTT_TEAM_TRAITOR & 10 // false
 TTT_TEAM_DETECTIVE & 10 // true
 ```
+
+
+
+Examples for convar values:
+* 0 - Nothing
+* 1 - Innocent
+* 4 - Traitor
+* 8 - Detective
+* 5 (1 + 4) - Innocent + Traitor
+* 9 (1 + 8) - Innocent + Detective
+* 12 (4 + 8) - Traitor + Detective
+* 13 (1 + 4 + 8) - Innocent + Traitor + Detective
