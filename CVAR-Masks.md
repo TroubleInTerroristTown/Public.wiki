@@ -16,7 +16,7 @@ TTT_TEAM_TRAITOR & 10 // false
 TTT_TEAM_DETECTIVE & 10 // true
 ```
 
-
+***
 
 Examples for convar values:
 * 2 - Innocent
